@@ -63,7 +63,6 @@ The system allows users to manage course records by performing various operation
 
 * `DSA project.cpp` – Source code
 * `DSA Project Report.docx` – Project documentation
-* `Slides.pptx` – Project presentation
 
 ---
 
